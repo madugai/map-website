@@ -43,7 +43,7 @@ const translations: Record<Language, Record<string, string>> = {
         "pricing.card2.subtitle": "Ideal for families or daily milk lovers",
         "pricing.card2.price": "71",
         "pricing.card2.monthly": "~₹2201/month",
-        "pricing.cta": "Book a free trial",
+        "pricing.cta": "Book a paid trial",
         "pricing.bottom": "Subscriptions are prepaid and billed monthly. Simple, transparent, and flexible.",
 
         // Products
@@ -353,7 +353,7 @@ const translations: Record<Language, Record<string, string>> = {
         "pricing.card2.subtitle": "குடும்பங்களுக்கு ஏற்றது",
         "pricing.card2.price": "71",
         "pricing.card2.monthly": "~₹2201/மாதம்",
-        "pricing.cta": "இலவசமாக பதிவு செய்யவும்",
+        "pricing.cta": "கட்டண சோதனைக்கு பதிவு செய்யவும்",
         "pricing.bottom": "விற்பனைக்கு முந்தைய சந்தா முறை. வெளிப்படையானது மற்றும் நெகிழ்வானது.",
 
         // Products
