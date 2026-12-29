@@ -126,7 +126,7 @@ class PricingScreen extends StatelessWidget {
                     const SizedBox(height: 16),
                     _PricingRowCard(
                       volume: '1 Litre',
-                      price: '71',
+                      price: '69',
                       perMonth: lang.t('pricing.card2.monthly'),
                       subtitle: lang.t('pricing.card2.subtitle'),
                       isPopular: true,

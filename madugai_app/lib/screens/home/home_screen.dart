@@ -443,7 +443,7 @@ class HomeScreen extends StatelessWidget {
                       _ProductMiniCard(
                         imagePath: 'assets/images/milk.jpg',
                         title: lang.t('products.milk.title'),
-                        price: '₹71/L',
+                        price: '₹69/L',
                         badge: lang.t('products.badge.bestSeller'),
                         color: const Color(0xFFF0F7EB),
                       ),
@@ -503,7 +503,7 @@ class HomeScreen extends StatelessWidget {
                     Expanded(
                       child: _PricingMiniCard(
                         volume: '1 Litre',
-                        price: '₹71',
+                        price: '₹69',
                         perMonth: lang.t('pricing.card2.monthly'),
                         isPopular: true,
                       ),
